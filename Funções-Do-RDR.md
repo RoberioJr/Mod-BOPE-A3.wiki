@@ -6,12 +6,12 @@ Uso:
 	VAL: Valor A Ser Processado
 	TIPO: Dinheiro = 0 | Banco = 1;
 
-Ex: Remover R$100,00 Da Carteira Do Jogador
+Ex: Adicionar R$100,00 Da Carteira Do Jogador
 [True,100,0] Call RDR_fnc_AdcSubGrana; 
 
 RDR_fnc_Notificar
 Uso:
-`
+
 ["MENSAGEM","TIPO"] remoteExec ["RDR_fnc_Notificar","ALVO"];
 MENSAGEM: Texto
 TIPO:
@@ -24,6 +24,6 @@ West: Todos Os Jogadores BOPE
 East: Todos Os Jogadores CV
 Independent: Todos || PCC
 -2: Todos Os Jogadores
-`
+
 Ex: Mensagem Do Tipo TitleText Para Todos Os Jogadores
 ["Iae Men kk",1] remoteExec ["RDR_fnc_Notificar",-2];
